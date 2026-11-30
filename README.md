@@ -176,7 +176,7 @@
   <p>I am open to junior roles, internships, and learning-focused collaborations.</p>
   <a href="mailto:repanptr977@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-22D3EE?style=for-the-badge&amp;logo=gmail&amp;logoColor=050816" alt="Email Reyy" /></a>
   <a href="https://www.linkedin.com/in/reifan-putra-a506a0321/"><img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/reift_.ma/"><img src="https://img.shields.io/badge/INSTAGRAM-0B1026?style=for-the-badge&amp;logo=instagram&amp;logoColor=A78BFA" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/revanomaly._/"><img src="https://img.shields.io/badge/INSTAGRAM-0B1026?style=for-the-badge&amp;logo=instagram&amp;logoColor=A78BFA" alt="Instagram" /></a>
   <br /><br />
 </div>
 

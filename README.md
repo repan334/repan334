@@ -141,22 +141,6 @@
 
 <br />
 
-<details>
-  <summary><strong>Open my learning direction</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td><strong>Now reinforcing</strong></td>
-      <td>NumPy, Pandas, Matplotlib, Seaborn, preprocessing, scikit-learn, model evaluation, and TensorFlow through small end-to-end projects.</td>
-    </tr>
-    <tr>
-      <td><strong>Next direction</strong></td>
-      <td>PyTorch, deep learning, NLP, transformers, LLM APIs, RAG, agents, vector databases, FastAPI, and deployment—step by step.</td>
-    </tr>
-  </table>
-  <p><em>This is a direction, not a claim of equal proficiency. Technologies move into my primary stack only after a project gives them evidence.</em></p>
-</details>
-
 ---
 
 ## Contribution trail

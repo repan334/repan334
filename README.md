@@ -3,8 +3,8 @@
     <img src="./assets/reyy-ai-system-preview-v1.gif" width="100%" alt="Animated system map linking the Reyy logo to source code, data preparation, model evaluation, neural networks, linear regression, and classification" />
   </a>
 
-  <h1>Hi, I'm Reyy - I turn ideas into useful software.</h1>
-  <p><strong>Junior Engineer building across product interfaces, backend flows, and the foundations of applied AI.</strong></p>
+  <h1>Hi, I'm Reyy - I Turn Ideas into Useful Software</h1>
+  <p><strong>Junior Engineer building across product interfaces, backend flows, and the foundations of applied AI</strong></p>
   <p>Software Engineering Student | Yogyakarta, Indonesia | Open to internships and junior opportunities</p>
 
   <a href="#selected-work"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-22D3EE?style=for-the-badge&amp;logo=github&amp;logoColor=050816" alt="Explore projects" /></a>
